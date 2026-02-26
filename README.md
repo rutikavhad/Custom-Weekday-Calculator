@@ -1,9 +1,9 @@
-#📅 Custom Weekday Calculator (Django Backend Logic)
+# 📅 Custom Weekday Calculator (Django Backend Logic)
 
 A custom-built weekday calculator written in Python and used in a Django backend.
 This project calculates the day of the week for any given date between 2001 – 2100 using self-designed logical mappings instead of Python’s built-in datetime library.
 
-*🚀 Features*
+* 🚀 Features *
 
 Custom year-key mapping (2001–2100)
 
@@ -17,7 +17,7 @@ Lightweight and fast
 
 Easily integrable into Django views or APIs
 
-#🧠 How It Works
+# 🧠 How It Works
 
 The logic is based on:
 
@@ -42,7 +42,7 @@ Index	Day
 6	Friday
 7	Saturday
 
-#📂 Project Structure
+#  📂 Project Structure
 ```bash
 project/
 │
